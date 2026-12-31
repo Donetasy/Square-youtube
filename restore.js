@@ -41,3 +41,10 @@ const observer = new MutationObserver((mutations) => {
 
 observer.observe(document, { childList: true, subtree: true });
 scan(document);
+
+let startupScans = 0;
+const startupScanTimer = setInterval(() => {
+  scan(document);
+  startupScans += 1;
+  if (startupScans === 20) clearInterval(startupScanTimer);
+}, 1000);

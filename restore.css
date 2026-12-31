@@ -1,0 +1,119 @@
+html.youtube-restore {
+  --yt-restore-radius: 12px;
+}
+html.youtube-restore ytd-app {
+  background: var(--yt-spec-base-background) !important;
+  color: var(--yt-spec-text-primary);
+}
+html.youtube-restore #masthead-container {
+  background: var(--yt-spec-base-background) !important;
+  box-shadow: none !important;
+}
+html.youtube-restore ytd-mini-guide-renderer,
+html.youtube-restore #guide-content,
+html.youtube-restore tp-yt-app-drawer {
+  background: var(--yt-spec-base-background) !important;
+}
+html.youtube-restore ytd-guide-renderer {
+  scrollbar-width: thin;
+}
+html.youtube-restore ytd-guide-entry-renderer,
+html.youtube-restore ytd-guide-collapsible-entry-renderer {
+  border-radius: 10px !important;
+}
+html.youtube-restore ytd-guide-entry-renderer:hover,
+html.youtube-restore ytd-guide-collapsible-entry-renderer:hover {
+  background: var(--yt-spec-10-percent-layer) !important;
+}
+html.youtube-restore ytd-chip-cloud-chip-renderer {
+  border-radius: 8px !important;
+}
+html.youtube-restore ytd-rich-grid-row #contents {
+  display: grid !important;
+  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  column-gap: 16px !important;
+  row-gap: 38px !important;
+}
+html.youtube-restore ytd-rich-item-renderer {
+  width: auto !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+}
+html.youtube-restore ytd-thumbnail,
+html.youtube-restore ytd-thumbnail yt-image img,
+html.youtube-restore ytd-thumbnail #thumbnail,
+html.youtube-restore ytd-playlist-thumbnail {
+  border-radius: var(--yt-restore-radius) !important;
+  overflow: hidden !important;
+}
+html.youtube-restore ytd-rich-item-renderer #video-title,
+html.youtube-restore ytd-compact-video-renderer #video-title,
+html.youtube-restore ytd-video-renderer #video-title {
+  color: var(--yt-spec-text-primary) !important;
+}
+html.youtube-restore ytd-video-meta-block,
+html.youtube-restore #metadata-line,
+html.youtube-restore ytd-channel-name {
+  color: var(--yt-spec-text-secondary) !important;
+}
+html.youtube-restore ytd-watch-flexy #columns {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 402px) !important;
+  align-items: start !important;
+  gap: 24px !important;
+  max-width: 1754px !important;
+  margin-inline: auto !important;
+}
+html.youtube-restore ytd-watch-flexy #primary,
+html.youtube-restore ytd-watch-flexy #secondary {
+  width: auto !important;
+  min-width: 0 !important;
+  max-width: none !important;
+}
+html.youtube-restore ytd-watch-flexy #secondary {
+  padding-top: 0 !important;
+}
+html.youtube-restore ytd-watch-flexy #player-container-outer,
+html.youtube-restore ytd-watch-flexy #player-container-inner,
+html.youtube-restore ytd-watch-flexy #movie_player {
+  width: 100% !important;
+  max-width: none !important;
+}
+html.youtube-restore ytd-watch-flexy ytd-compact-video-renderer {
+  margin-bottom: 8px !important;
+}
+html.youtube-restore ytd-watch-flexy ytd-compact-video-renderer ytd-thumbnail {
+  border-radius: 8px !important;
+}
+html.youtube-restore ytd-watch-flexy #owner,
+html.youtube-restore ytd-watch-flexy #top-row,
+html.youtube-restore ytd-watch-flexy #bottom-row {
+  border-color: var(--yt-spec-10-percent-layer) !important;
+}
+@media (max-width: 1200px) {
+  html.youtube-restore ytd-rich-grid-row #contents {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+  html.youtube-restore ytd-watch-flexy #columns {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 34%) !important;
+    gap: 18px !important;
+  }
+}
+@media (max-width: 900px) {
+  html.youtube-restore ytd-rich-grid-row #contents {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    column-gap: 12px !important;
+  }
+  html.youtube-restore ytd-watch-flexy #columns {
+    display: block !important;
+  }
+  html.youtube-restore ytd-watch-flexy #secondary {
+    margin-top: 24px !important;
+  }
+}
+@media (max-width: 600px) {
+  html.youtube-restore ytd-rich-grid-row #contents {
+    grid-template-columns: minmax(0, 1fr) !important;
+    row-gap: 24px !important;
+  }
+}

@@ -28,17 +28,6 @@ html.youtube-restore ytd-guide-collapsible-entry-renderer:hover {
 html.youtube-restore ytd-chip-cloud-chip-renderer {
   border-radius: 8px !important;
 }
-html.youtube-restore ytd-rich-grid-row #contents {
-  display: grid !important;
-  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-  column-gap: 16px !important;
-  row-gap: 38px !important;
-}
-html.youtube-restore ytd-rich-item-renderer {
-  width: auto !important;
-  min-width: 0 !important;
-  margin: 0 !important;
-}
 html.youtube-restore ytd-thumbnail,
 html.youtube-restore ytd-thumbnail yt-image img,
 html.youtube-restore ytd-thumbnail #thumbnail,
@@ -91,29 +80,16 @@ html.youtube-restore ytd-watch-flexy #bottom-row {
   border-color: var(--yt-spec-10-percent-layer) !important;
 }
 @media (max-width: 1200px) {
-  html.youtube-restore ytd-rich-grid-row #contents {
-    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  }
   html.youtube-restore ytd-watch-flexy #columns {
     grid-template-columns: minmax(0, 1fr) minmax(280px, 34%) !important;
     gap: 18px !important;
   }
 }
 @media (max-width: 900px) {
-  html.youtube-restore ytd-rich-grid-row #contents {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-    column-gap: 12px !important;
-  }
   html.youtube-restore ytd-watch-flexy #columns {
     display: block !important;
   }
   html.youtube-restore ytd-watch-flexy #secondary {
     margin-top: 24px !important;
-  }
-}
-@media (max-width: 600px) {
-  html.youtube-restore ytd-rich-grid-row #contents {
-    grid-template-columns: minmax(0, 1fr) !important;
-    row-gap: 24px !important;
   }
 }

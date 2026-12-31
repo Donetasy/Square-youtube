@@ -3,11 +3,41 @@
   --yt-button-border-radius: 0px !important;
 }
 
+:host {
+  --yt-thumbnail-border-radius: 0px !important;
+  --yt-button-border-radius: 0px !important;
+}
+
+html,
+body,
 ytd-app,
 ytd-app *,
 ytd-popup-container,
 ytd-popup-container * {
   font-family: Roboto, Arial, sans-serif !important;
+}
+
+:host,
+:host * {
+  font-family: Roboto, Arial, sans-serif !important;
+}
+
+*,
+*::before,
+*::after {
+  border-radius: 0 !important;
+}
+
+:host,
+:host *,
+ytd-thumbnail,
+ytd-playlist-thumbnail,
+yt-img-shadow,
+#thumbnail,
+#video-preview,
+#hover-overlays,
+#mouseover-overlay {
+  border-radius: 0 !important;
 }
 
 ytd-app {
@@ -56,6 +86,7 @@ ytd-thumbnail,
 ytd-playlist-thumbnail,
 #thumbnail {
   overflow: hidden !important;
+  clip-path: inset(0) !important;
 }
 
 ytd-rich-item-renderer #video-title,
@@ -136,7 +167,5 @@ ytd-watch-flexy ytd-compact-video-renderer {
 
   ytd-watch-flexy #secondary {
     margin-top: 24px !important;
-  }
-}
   }
 }

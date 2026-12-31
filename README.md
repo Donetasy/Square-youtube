@@ -1,10 +1,10 @@
 #Install guide or something
 
--CLOSE YOUTUBE PLSSSSSSSS
+- CLOSE YOUTUBE PLSSSSSSSS
 
--Donwload the zip from the repo
+- Donwload the zip from the repo
 
--Open chrome Extentions and enable Developer Mode
+- Open chrome Extentions and enable Developer Mode
 
 - Uploade the file
 

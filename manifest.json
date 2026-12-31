@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
-  "name": "YouTube Restore",
-  "description": "Lets Hope This Works",
+  "name": ":3",
+  "description": "Youtube is Squary",
   "version": "1.0.0",
   "content_scripts": [
     {

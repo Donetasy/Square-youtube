@@ -1,12 +1,20 @@
 {
   "manifest_version": 3,
   "name": "YouTube Restore",
-  "description": "Lets hope this works",
+  "description": "Lets Hope This Works",
   "version": "1.0.0",
   "content_scripts": [
     {
       "matches": ["https://www.youtube.com/*"],
-      "css": ["restore.css"]
+      "css": ["restore.css"],
+      "js": ["restore.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["restore.css"],
+      "matches": ["https://www.youtube.com/*"]
     }
   ]
 }
